@@ -5,6 +5,7 @@ public:
         string romans[] = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
         string romanValue = "";
         for(int i = 0; i < 13; i++){
+            if(num == 0) break;
             while(num >= integers[i]){
                 romanValue += romans[i];
                 num -= integers[i];
