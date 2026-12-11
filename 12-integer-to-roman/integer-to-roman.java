@@ -4,6 +4,7 @@ class Solution {
         String[] romans = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
         StringBuilder romanValue = new StringBuilder("");
         for(int i = 0; i < 13; i++){
+            if(num == 0) break;
             while(num >= integers[i]){
                 romanValue.append(romans[i]);
                 num -= integers[i];
